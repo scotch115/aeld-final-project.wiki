@@ -21,8 +21,8 @@ The [avionics](https://github.com/scotch115/Pathfinder_Avionics) project uses a 
 This project will leverage the "aesdchar driver" and "aesdsocket" implementations from the previous course, ECEA5306, found [here](https://github.com/cu-ecen-aeld/assignments-3-and-later-scotch115/tree/main) for developing and testing the driver for this course. 
 
 # Source Code Organization
-Buildroot Repository will be hosted in ***this*** repository.
-Application code will be hosted at [Pathfinder_Avionics](https://github.com/scotch115/Pathfinder_Avionics)
+Buildroot Repository will be hosted in ***this*** repository.  
+Application code will be stored in the [Pathfinder_Avionics](https://github.com/scotch115/Pathfinder_Avionics) repository.  
 
 # Schedule Page
 [Project Schedule / Backlog](https://github.com/scotch115/aeld-final-project/wiki/Final-Project-Schedule)
