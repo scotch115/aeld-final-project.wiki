@@ -15,14 +15,14 @@ This project will utilize the [Pathfinder_Avionics](https://github.com/scotch115
 This project will leverage the "aesdchar driver" and "aesdsocket" implementations from the previous course, ECEA5306, found [here](https://github.com/cu-ecen-aeld/assignments-3-and-later-scotch115/tree/main) for developing and testing the driver for this course. 
 
 # New Content
-The [Pathfinder_Avionics](https://github.com/scotch115/Pathfinder_Avionics) project uses a custom protocol to encode scalar data as binary values to send over 900MHz radio, called the Payload Data Transmit Protocol (PDTP). The microcontroller software will be slightly modified to send data over Serial/UART instead of radio in order to be compatible with the Linux driver code that this project will produce. 
+The [avionics](https://github.com/scotch115/Pathfinder_Avionics) project uses a custom protocol to encode scalar data as binary values to send over 900MHz radio, called the Payload Data Transmit Protocol (PDTP), which is defined in Section 5 of the project's [Interface Control Document](https://github.com/scotch115/Pathfinder_Avionics/blob/main/Documentation/BLEP-01.pdf). The microcontroller software will be slightly modified to send data over Serial/UART instead of radio in order to be compatible with the Linux driver code that this project will produce. 
 
 # Shared Material
 This project will leverage the "aesdchar driver" and "aesdsocket" implementations from the previous course, ECEA5306, found [here](https://github.com/cu-ecen-aeld/assignments-3-and-later-scotch115/tree/main) for developing and testing the driver for this course. 
 
 # Source Code Organization
-Buildroot Repository will be hosted at [TBD]  
-Application code will be hosted in repository at [TBD]  
+Buildroot Repository will be hosted in ***this*** repository.
+Application code will be hosted at [Pathfinder_Avionics](https://github.com/scotch115/Pathfinder_Avionics)
 
 # Schedule Page
 [Project Schedule / Backlog](https://github.com/scotch115/aeld-final-project/wiki/Final-Project-Schedule)
