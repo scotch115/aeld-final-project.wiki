@@ -1,5 +1,5 @@
 # Overview
-The goal of this project is to build and implement a Linux driver to process encoded sensor data. The driver will be installed alongside a Buildroot Linux image onto a Raspberry Pi 3, which will receive packetized data over a Serial/UART connection from a Teensy 3.2 microcontroller. The Teensy 3.2 will read data from a BME280 Temperature Sensor and an MPU6050 Gyroscope, both over I^2C. The following image outlines the connected hardware components at a high level:
+The goal of this project is to build and implement a Linux driver to process encoded sensor data. The driver will be installed alongside a Buildroot Linux image onto a Raspberry Pi 3, which will receive packetized data over a Serial/UART connection from a Teensy 3.2 microcontroller. The Teensy 3.2 will read data from a BME280 Temperature Sensor and an MPU6050 Gyroscope, both over I^2C. The following image outlines the connected hardware components at a high level:  
 <img width="75%" alt="ECEA5307_Final_BlockDiagram" src="https://github.com/user-attachments/assets/6fc315ca-ae13-4e67-8f08-702c891b8bb9" />
 
 # Target Build System
@@ -25,4 +25,4 @@ Buildroot Repository will be hosted at [TBD]
 Application code will be hosted in repository at [TBD]  
 
 # Schedule Page
-Schedule TBD
+[Project Schedule / Backlog](https://github.com/scotch115/aeld-final-project/wiki/Final-Project-Schedule)
