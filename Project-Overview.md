@@ -27,3 +27,6 @@ Application code will be stored in the [Pathfinder_Avionics](https://github.com/
 # Schedule Page
 [Project Schedule / Backlog Page](https://github.com/scotch115/aeld-final-project/wiki/Final-Project-Schedule)  
 [Project Schedule (GitHub Project)](https://github.com/users/scotch115/projects/2/views/1)
+
+# Final Project Page
+[Jordan Gamache's Final Project Video](https://github.com/scotch115/aeld-final-project/wiki/Jordan-Gamache's-Final-Project-Video)
