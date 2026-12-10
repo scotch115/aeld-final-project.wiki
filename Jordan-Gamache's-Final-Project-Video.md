@@ -2,7 +2,7 @@
 This page provide's an overview of Jordan's contribution to the AESD Final Project.
 
 # Video Outline
-See <TODO: insert link to video>
+See [Final Project Video](https://drive.google.com/file/d/1FgxODE5iWyMP-rUJlhQBb8-wK-qMED2J/view?usp=sharing)
 
 The video contains:
 * An explanation of the Payload Data Transmit Protocol (PDTP) used in the project
